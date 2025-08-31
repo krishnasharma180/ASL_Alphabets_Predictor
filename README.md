@@ -1,4 +1,4 @@
-# ASL Alphabet Predictor — README
+# ASL Alphabet Predictor 
 
 Real-time American Sign Language (ASL) alphabet prediction using a webcam, powered by **MediaPipe Hands**, **OpenCV**, and a **scikit-learn** model. This project extracts hand landmarks from live video, scales them, and predicts the corresponding ASL alphabet letter.
 
