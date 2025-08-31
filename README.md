@@ -35,7 +35,7 @@ source venv/bin/activate # Mac/Linux
 # Install dependencies
 pip install opencv-python mediapipe scikit-learn joblib numpy
 ```
-##Run
+## Run
 ```bash
 python predict_asl.py
 ```
