@@ -23,6 +23,9 @@ Real-time American Sign Language (ASL) alphabet prediction using a webcam, power
 - joblib
 
 ---
+## ASL Chart
+-![ASL Alphabet Chart]([images/asl_chart.png](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.lingvano.com%2Fasl%2Fblog%2Fsign-language-alphabet%2F&psig=AOvVaw1HR0ao50LS74dB9Q2q1jJU&ust=1756725333220000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCMis-fz1tI8DFQAAAAAdAAAAABAZ))
+
 
 ## ⚙️ Setup
 
